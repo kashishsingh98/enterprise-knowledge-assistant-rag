@@ -1,0 +1,2 @@
+# Validation-only tools (not needed to run the app)
+pymupdf~=1.24

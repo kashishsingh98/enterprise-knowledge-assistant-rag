@@ -1,0 +1,42 @@
+Acme Corp - Remote and Hybrid Work Policy (HR-130)
+
+Company: Acme Corp
+Policy title: Remote and Hybrid Work Policy
+Policy ID: HR-130
+Policy owner: People Operations and Workplace Services
+Effective date: 1 March 2025
+Version: 1.3
+Last reviewed: 14 February 2025
+Applies to: All employees of Acme Corp in office-based, hybrid and fully remote roles.
+Contact: HR Service Desk, hr-help@acme.example
+Document status: Fictional sample document for testing
+
+1. Hybrid Schedule
+
+Employees in office-based roles work in the office at least 3 days per week. Teams choose their anchor days together, and managers confirm them at the start of each quarter. A day counts as an office day when the employee badges in at an Acme Corp office.
+
+A line manager may approve a temporary exemption from the office-day requirement for up to 4 weeks, for example for medical reasons.
+
+2. Fully Remote Roles
+
+Roles marked as fully remote in the job description are exempt from the office-day requirement. Fully remote employees must still be available during core hours, 10:00 to 16:00 in their team's time zone.
+
+3. Working From Another Location
+
+Employees may work from another location within their country of employment for up to 20 days per calendar year, with line manager approval.
+
+Working from a different country needs approval from both HR and Legal, requested at least 30 days in advance because of tax and immigration rules. Days spent abroad count towards the same 20-day annual allowance.
+
+4. Home Office Support
+
+Acme Corp provides a one-time home office stipend of $500 for equipment such as a desk, chair or monitor. Receipts must be submitted in the HR Portal within 60 days of purchase. Internet costs are not reimbursed.
+
+IT issues a company laptop and a second monitor to every employee.
+
+5. Security While Remote
+
+All remote work must follow the IT Security Policy (IT-300), including mandatory VPN use on public networks and keeping customer data off personal cloud storage.
+
+6. Performance and Support
+
+Remote and hybrid employees are evaluated on the same criteria as office-based employees, as described in the Employee Handbook (HR-101). Questions go to hr-help@acme.example.

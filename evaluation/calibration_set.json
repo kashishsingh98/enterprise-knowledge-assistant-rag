@@ -1,0 +1,18 @@
+{
+  "purpose": "Used ONLY to tune MIN_TOP_SCORE / MAX_SCORE_GAP (run_eval.py --calibrate). Never mixed with eval_set.json, so the reported eval numbers are not tuned on their own questions.",
+  "items": [
+    {"id": "C01", "type": "answerable", "question": "What is the maximum hotel rate for a domestic stay?", "expected_sources": ["Travel_Policy.pdf"]},
+    {"id": "C02", "type": "answerable", "question": "How many weeks of parental leave does the secondary caregiver get?", "expected_sources": ["Leave_Policy.pdf"]},
+    {"id": "C03", "type": "answerable", "question": "What is the annual learning budget?", "expected_sources": ["Benefits_Guide.pdf"]},
+    {"id": "C04", "type": "answerable", "question": "What should I do if I receive a phishing email?", "expected_sources": ["IT_Security_Policy.docx"]},
+    {"id": "C05", "type": "answerable", "question": "Who can I report harassment to?", "expected_sources": ["Code_of_Conduct.docx"]},
+    {"id": "C06", "type": "answerable", "question": "What are the core collaboration hours?", "expected_sources": ["Employee_Handbook.pdf", "Remote_Work_Policy.txt"]},
+    {"id": "C07", "type": "answerable", "question": "How many paid volunteering days do I get?", "expected_sources": ["Leave_Policy.pdf"]},
+    {"id": "C08", "type": "answerable", "question": "How much is the employee referral bonus?", "expected_sources": ["Employee_Handbook.pdf"]},
+    {"id": "C09", "type": "answerable", "question": "How do I reset my password if I am locked out?", "expected_sources": ["Company_FAQ.md"]},
+    {"id": "C10", "type": "refuse", "question": "What is the price of a stapler in the supply room?"},
+    {"id": "C11", "type": "refuse", "question": "Who won the football match last night?"},
+    {"id": "C12", "type": "refuse", "question": "How do I get a parking permit for the Berlin office?"},
+    {"id": "C13", "type": "refuse", "question": "What is the company's annual revenue?"}
+  ]
+}

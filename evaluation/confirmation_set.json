@@ -1,0 +1,17 @@
+{
+  "purpose": "Fresh questions written AFTER the citation/verification fix that followed the first held-out run (see README, 'Evaluation history'). Nothing in the pipeline was tuned on these. Same schema as eval_set.json.",
+  "items": [
+    {"id": "G01", "type": "answerable", "question": "What happens to my wellness stipend and learning budget when I leave Acme?", "expected_sources": ["Benefits_Guide.pdf"], "required_facts": ["last working day"]},
+    {"id": "G02", "type": "answerable", "question": "How late can I cancel a leave request I already booked?", "expected_sources": ["Leave_Policy.pdf"], "required_facts": ["2 working days"]},
+    {"id": "G03", "type": "answerable", "question": "My laptop was stolen. Who do I call and how quickly must I report it?", "expected_sources": ["IT_Security_Policy.docx"], "required_facts": ["1 hour", "4357"]},
+    {"id": "G04", "type": "multihop", "question": "If I submit an expense claim 40 days after I got back from a trip, will it be reimbursed?", "expected_sources": ["Travel_Policy.pdf"], "required_facts": [["rejected", "unless"], "corporate controller"]},
+    {"id": "G05", "type": "answerable", "question": "Which cities qualify for the highest daily allowance?", "expected_sources": ["Travel_Policy.pdf"], "required_facts": ["london", "tokyo"]},
+    {"id": "G06", "type": "answerable", "question": "Which multi-factor authentication methods are accepted?", "expected_sources": ["IT_Security_Policy.docx"], "required_facts": ["authenticator", "hardware"]},
+    {"id": "G07", "type": "answerable", "question": "How long do I have to finish the annual Code of Conduct training?", "expected_sources": ["Code_of_Conduct.docx"], "required_facts": ["30 days"]},
+    {"id": "G08", "type": "answerable", "question": "What is the maximum employer 401(k) match and what contribution am I enrolled at by default?", "expected_sources": ["Benefits_Guide.pdf"], "required_facts": ["4%", "3%"]},
+    {"id": "G09", "type": "followup", "history": [{"user": "How much leave do I get for a bereavement?", "assistant": "Employees get 5 days of paid leave for an immediate family member and 2 days for other close relatives [1]."}],
+     "question": "Is that paid?", "expected_standalone": [["bereavement"], ["paid"]], "expected_sources": ["Leave_Policy.pdf"], "required_facts": ["paid"]},
+    {"id": "G10", "type": "refuse", "question": "What is Acme's policy on bringing pets to the office?", "should_refuse": true},
+    {"id": "G11", "type": "refuse", "question": "Who is the head of the Austin office?", "should_refuse": true}
+  ]
+}

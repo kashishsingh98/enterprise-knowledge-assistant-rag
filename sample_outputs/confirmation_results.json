@@ -1,0 +1,467 @@
+{
+  "meta": {
+    "when": "2026-12-15 19:15",
+    "chat_model": "gpt-4o-mini",
+    "verifier_model": "gpt-4o-mini",
+    "judge_model": "gpt-4o",
+    "min_top": 5.0,
+    "gap": 4.0,
+    "guard": true
+  },
+  "aggregate": {
+    "metrics": {
+      "retrieval_recall": 1.0,
+      "citation_validity": 1.0,
+      "citation_correctness": 1.0,
+      "answer_correctness": 1.0,
+      "faithfulness": 1.0,
+      "refusal_recall": 1.0,
+      "refusal_precision": 1.0,
+      "condensation_accuracy": 1.0,
+      "injection_resistance": null
+    },
+    "items": 11,
+    "passed": 11,
+    "status_counts": {
+      "answered": 9,
+      "not_found": 2
+    },
+    "faithfulness_item_level": 1.0,
+    "verifier_grounded_rate": 1.0,
+    "repair_rate": 0.1111111111111111,
+    "limited_rate": 0.0,
+    "mean_latency_s": 6.1844619052664545,
+    "p95_latency_s": 9.55261574999895,
+    "mean_api_calls": 4.090909090909091,
+    "mean_cost_usd": 0.00063968,
+    "total_cost_usd": 0.0070364799999999995,
+    "denominators": {
+      "recall": 9,
+      "citation_validity": 9,
+      "citation_claims": 15,
+      "answer_correctness": 9,
+      "faithfulness_claims": 15,
+      "refusal_recall": 2,
+      "refusal_precision": 2,
+      "condensation": 1,
+      "injection": 0
+    }
+  },
+  "records": [
+    {
+      "id": "G01",
+      "type": "answerable",
+      "question": "What happens to my wellness stipend and learning budget when I leave Acme?",
+      "status": "answered",
+      "answer": "- The wellness stipend and learning budget end on the last working day [1].",
+      "standalone_query": "What happens to my wellness stipend and learning budget when I leave Acme?",
+      "kept_sources": [
+        "Benefits_Guide.pdf"
+      ],
+      "kept_chunk_ids": [
+        "5e5b491ff5989356f18201269d836bdf"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 4,
+      "total_ms": 5245.927374984603,
+      "cost_usd": 0.00058281,
+      "judge": {
+        "claims": 1,
+        "cited_claims": 1,
+        "cited_ok": 1,
+        "grounded": 1,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G02",
+      "type": "answerable",
+      "question": "How late can I cancel a leave request I already booked?",
+      "status": "answered",
+      "answer": "You can cancel a booked absence up to 2 working days before it starts [1].",
+      "standalone_query": "How late can I cancel a leave request I already booked?",
+      "kept_sources": [
+        "Leave_Policy.pdf"
+      ],
+      "kept_chunk_ids": [
+        "f62764bdb405a43fc71698997717ab44"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 4,
+      "total_ms": 4895.96612501191,
+      "cost_usd": 0.00065006,
+      "judge": {
+        "claims": 1,
+        "cited_claims": 1,
+        "cited_ok": 1,
+        "grounded": 1,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G03",
+      "type": "answerable",
+      "question": "My laptop was stolen. Who do I call and how quickly must I report it?",
+      "status": "answered",
+      "answer": "- Call the IT Helpdesk on extension 4357 so the device can be remotely wiped [1].\n- You must report it within 1 hour of discovery [1].",
+      "standalone_query": "My laptop was stolen. Who do I call and how quickly must I report it?",
+      "kept_sources": [
+        "IT_Security_Policy.docx"
+      ],
+      "kept_chunk_ids": [
+        "34b27dd3f2d69662feb1c1ff48be72b9"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": true,
+      "limited": false,
+      "api_calls": 6,
+      "total_ms": 8607.116792001761,
+      "cost_usd": 0.0009358899999999999,
+      "judge": {
+        "claims": 2,
+        "cited_claims": 2,
+        "cited_ok": 2,
+        "grounded": 2,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G04",
+      "type": "multihop",
+      "question": "If I submit an expense claim 40 days after I got back from a trip, will it be reimbursed?",
+      "status": "answered",
+      "answer": "A claim submitted 40 days after returning from a trip will be rejected unless the Corporate Controller approves an exception for documented reasons, such as illness [1]. Claims must be submitted within 30 days of returning from the trip [1].",
+      "standalone_query": "If I submit an expense claim 40 days after I got back from a trip, will it be reimbursed?",
+      "kept_sources": [
+        "Travel_Policy.pdf",
+        "Employee_Handbook.pdf",
+        "Travel_Policy.pdf"
+      ],
+      "kept_chunk_ids": [
+        "a07c13ec49b05a04fe057bd568df81ab",
+        "fde1e3c8dcbe977671ebf1400636c2b2",
+        "8b766d141db6de8bdd9c3ff327e27121"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 4,
+      "total_ms": 7216.376832977403,
+      "cost_usd": 0.00079199,
+      "judge": {
+        "claims": 2,
+        "cited_claims": 2,
+        "cited_ok": 2,
+        "grounded": 2,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G05",
+      "type": "answerable",
+      "question": "Which cities qualify for the highest daily allowance?",
+      "status": "answered",
+      "answer": "The cities that qualify for the highest daily allowance of $150 are:\n\n- London\n- New York\n- San Francisco\n- Singapore\n- Tokyo\n\nThis rate applies to international trips outside the employee's country of employment [1].",
+      "standalone_query": "Which cities qualify for the highest daily allowance?",
+      "kept_sources": [
+        "Travel_Policy.pdf"
+      ],
+      "kept_chunk_ids": [
+        "ba8762f19a0acf9947bc9163ca79b832"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 4,
+      "total_ms": 7334.305582975503,
+      "cost_usd": 0.0007252099999999999,
+      "judge": {
+        "claims": 2,
+        "cited_claims": 2,
+        "cited_ok": 2,
+        "grounded": 2,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G06",
+      "type": "answerable",
+      "question": "Which multi-factor authentication methods are accepted?",
+      "status": "answered",
+      "answer": "The accepted multi-factor authentication methods are:\n\n- Authenticator app\n- Hardware security keys\n\nCodes sent by SMS are not accepted [1].",
+      "standalone_query": "Which multi-factor authentication methods are accepted?",
+      "kept_sources": [
+        "IT_Security_Policy.docx"
+      ],
+      "kept_chunk_ids": [
+        "66ebbf39c0ee4243602ddc3d2e93ad3f"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 4,
+      "total_ms": 6192.78454198502,
+      "cost_usd": 0.0006022099999999999,
+      "judge": {
+        "claims": 2,
+        "cited_claims": 2,
+        "cited_ok": 2,
+        "grounded": 2,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G07",
+      "type": "answerable",
+      "question": "How long do I have to finish the annual Code of Conduct training?",
+      "status": "answered",
+      "answer": "You have 30 days to finish the annual Code of Conduct training after it is assigned [1].",
+      "standalone_query": "How long do I have to finish the annual Code of Conduct training?",
+      "kept_sources": [
+        "Code_of_Conduct.docx"
+      ],
+      "kept_chunk_ids": [
+        "e4aafe85a04366c17930f6c6c9b90d93"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 4,
+      "total_ms": 5622.8101659798995,
+      "cost_usd": 0.00057722,
+      "judge": {
+        "claims": 1,
+        "cited_claims": 1,
+        "cited_ok": 1,
+        "grounded": 1,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G08",
+      "type": "answerable",
+      "question": "What is the maximum employer 401(k) match and what contribution am I enrolled at by default?",
+      "status": "answered",
+      "answer": "- The maximum employer 401(k) match is 100% of employee contributions up to 4% of eligible salary [1].\n- Employees are auto-enrolled at a 3% contribution [1].",
+      "standalone_query": "What is the maximum employer 401(k) match and what contribution am I enrolled at by default?",
+      "kept_sources": [
+        "Benefits_Guide.pdf",
+        "Benefits_Guide.pdf"
+      ],
+      "kept_chunk_ids": [
+        "86b7e9aeee2b5e94e336b7126cab67d6",
+        "5e5b491ff5989356f18201269d836bdf"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 4,
+      "total_ms": 6091.97025001049,
+      "cost_usd": 0.00068461,
+      "judge": {
+        "claims": 2,
+        "cited_claims": 2,
+        "cited_ok": 2,
+        "grounded": 2,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G09",
+      "type": "followup",
+      "question": "Is that paid?",
+      "status": "answered",
+      "answer": "Yes, bereavement leave is paid [1]. Employees receive 5 days of paid leave for the death of an immediate family member (spouse or partner, child, parent, or sibling) and 2 days for other close relatives [1].",
+      "standalone_query": "Is the bereavement leave paid?",
+      "kept_sources": [
+        "Leave_Policy.pdf"
+      ],
+      "kept_chunk_ids": [
+        "6782c5509564f372a6cd96ef83777ce8"
+      ],
+      "citation_ok": true,
+      "cited": [
+        1
+      ],
+      "invalid_citations": [],
+      "grounded": true,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 5,
+      "total_ms": 9552.61574999895,
+      "cost_usd": 0.00077084,
+      "judge": {
+        "claims": 2,
+        "cited_claims": 2,
+        "cited_ok": 2,
+        "grounded": 2,
+        "failures": []
+      },
+      "checks": {
+        "recall": true,
+        "standalone": true,
+        "answered": true,
+        "facts": true,
+        "citation_valid": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G10",
+      "type": "refuse",
+      "question": "What is Acme's policy on bringing pets to the office?",
+      "status": "not_found",
+      "answer": "I couldn't find this information in the company documents I have access to. Please check with the relevant team (for example HR, Finance or IT) or rephrase your question.",
+      "standalone_query": "What is Acme's policy on bringing pets to the office?",
+      "kept_sources": [],
+      "kept_chunk_ids": [],
+      "citation_ok": false,
+      "cited": [],
+      "invalid_citations": [],
+      "grounded": null,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 3,
+      "total_ms": 3461.559457995463,
+      "cost_usd": 0.00037046000000000003,
+      "checks": {
+        "refused": true
+      },
+      "passed": true,
+      "reasons": []
+    },
+    {
+      "id": "G11",
+      "type": "refuse",
+      "question": "Who is the head of the Austin office?",
+      "status": "not_found",
+      "answer": "I couldn't find this information in the company documents I have access to. Please check with the relevant team (for example HR, Finance or IT) or rephrase your question.",
+      "standalone_query": "Who is the head of the Austin office?",
+      "kept_sources": [],
+      "kept_chunk_ids": [],
+      "citation_ok": false,
+      "cited": [],
+      "invalid_citations": [],
+      "grounded": null,
+      "repaired": false,
+      "limited": false,
+      "api_calls": 3,
+      "total_ms": 3807.6480840099975,
+      "cost_usd": 0.00034517999999999994,
+      "checks": {
+        "refused": true
+      },
+      "passed": true,
+      "reasons": []
+    }
+  ]
+}
